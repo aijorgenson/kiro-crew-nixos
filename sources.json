@@ -1,13 +1,13 @@
 {
-  "version": "0.14.1",
+  "version": "0.14.2",
   "sources": {
     "x86_64-linux": {
-      "url": "https://download.crew.kiro.dev/desktop/stable/0.14.1/KiroCrew-x86_64.AppImage",
-      "hash": "sha256-iDANA/pe/q444LyOuSx4dYxrtCWNnr5olZRvzJa0wh8="
+      "url": "https://download.crew.kiro.dev/desktop/stable/0.14.2/KiroCrew-x86_64.AppImage",
+      "hash": "sha256-jb0EY4FJkNt8mslj5OTUJd0Ljp4oMhiTPSgBwSzK/ZU="
     },
     "aarch64-linux": {
-      "url": "https://download.crew.kiro.dev/desktop/stable/0.14.1/KiroCrew-aarch64.AppImage",
-      "hash": "sha256-xMYphuAQeJeD7d6CUOFTeRyNiuptS7+szbppDUvSk2c="
+      "url": "https://download.crew.kiro.dev/desktop/stable/0.14.2/KiroCrew-aarch64.AppImage",
+      "hash": "sha256-j9+jfGBxqXBxyLTZb86cALFEAUmdSrVBIxrEbO7j8nE="
     }
   },
   "kiroCli": {
