@@ -11,15 +11,15 @@
     }
   },
   "kiroCli": {
-    "version": "3.11.0",
+    "version": "3.11.1",
     "sources": {
       "x86_64-linux": {
-        "url": "https://prod.download.cli.kiro.dev/stable/3.11.0/kirocli-x86_64-linux.zip",
-        "hash": "sha256-sVD6kKxInZZUNnutnrJ/NRYyZXaMUWlOM4sZCrSubW0="
+        "url": "https://prod.download.cli.kiro.dev/stable/3.11.1/kirocli-x86_64-linux.zip",
+        "hash": "sha256-lgDtfSlkYUUqQBSB5UrXJddtsyhv+BAN5hw/PPeB49Y="
       },
       "aarch64-linux": {
-        "url": "https://prod.download.cli.kiro.dev/stable/3.11.0/kirocli-aarch64-linux.zip",
-        "hash": "sha256-svwuPKuxpFXIa39MFOfsnhU/EpReF3o7jpHtj6ggUvY="
+        "url": "https://prod.download.cli.kiro.dev/stable/3.11.1/kirocli-aarch64-linux.zip",
+        "hash": "sha256-oNPbtSmV9s6ftHL2Fbjd3M5o9TKsq35UuREvBrW1Ly0="
       }
     }
   }
