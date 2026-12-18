@@ -1,25 +1,25 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "sources": {
     "x86_64-linux": {
-      "url": "https://download.crew.kiro.dev/desktop/stable/0.15.0/KiroCrew-x86_64.AppImage",
-      "hash": "sha256-veF6H+I5OVfc5XfYAe4xEbVvQyC3Kj3CSdt1UNlgc04="
+      "url": "https://download.crew.kiro.dev/desktop/stable/0.16.0/KiroCrew-x86_64.AppImage",
+      "hash": "sha256-ZVGUjc/Mq/96YyaMmdpChnYQ6DX8hugmrhGyKfZwt2k="
     },
     "aarch64-linux": {
-      "url": "https://download.crew.kiro.dev/desktop/stable/0.15.0/KiroCrew-aarch64.AppImage",
-      "hash": "sha256-fiHXPKSvY32IoVbo+8I56G7F7MNtjKXXHGsU6lsBypE="
+      "url": "https://download.crew.kiro.dev/desktop/stable/0.16.0/KiroCrew-aarch64.AppImage",
+      "hash": "sha256-Ij23MIrezCCYmdj79O9SapMiXVXUUvUtcJDTvj1BQ+k="
     }
   },
   "kiroCli": {
-    "version": "3.11.1",
+    "version": "3.12.1",
     "sources": {
       "x86_64-linux": {
-        "url": "https://prod.download.cli.kiro.dev/stable/3.11.1/kirocli-x86_64-linux.zip",
-        "hash": "sha256-lgDtfSlkYUUqQBSB5UrXJddtsyhv+BAN5hw/PPeB49Y="
+        "url": "https://prod.download.cli.kiro.dev/stable/3.12.1/kirocli-x86_64-linux.zip",
+        "hash": "sha256-OmlGpF5EgRA2bD712dUOt9tTYIFM3aZIYoqU2hUWqTY="
       },
       "aarch64-linux": {
-        "url": "https://prod.download.cli.kiro.dev/stable/3.11.1/kirocli-aarch64-linux.zip",
-        "hash": "sha256-oNPbtSmV9s6ftHL2Fbjd3M5o9TKsq35UuREvBrW1Ly0="
+        "url": "https://prod.download.cli.kiro.dev/stable/3.12.1/kirocli-aarch64-linux.zip",
+        "hash": "sha256-IwI9MXo92/KjwNVEiProDUgU/fB2igliTjB6yjM1IlE="
       }
     }
   }
